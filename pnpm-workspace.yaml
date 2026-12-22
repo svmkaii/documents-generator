@@ -1,0 +1,5 @@
+# esbuild (dep de tsx, script "dev") autorisé à exécuter son script de build.
+# pnpm 11 écrit ce stub et bloque tant qu'il vaut autre chose que true/false
+# -> sans ça, `pnpm dev` sort en ERR_PNPM_IGNORED_BUILDS avant de lancer le serveur.
+allowBuilds:
+  esbuild: true

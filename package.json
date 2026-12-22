@@ -1,0 +1,26 @@
+{
+  "name": "noqta-docgen-bridge",
+  "version": "0.1.0",
+  "description": "Bridge HTTP qui pilote Claude Code CLI en mode headless pour NOQTA DocGen",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "tsx watch --env-file=.env src/server.ts",
+    "build": "tsc",
+    "start": "node --env-file=.env dist/server.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "fastify": "^5.2.0",
+    "p-queue": "^8.0.1",
+    "pino-pretty": "^11.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
